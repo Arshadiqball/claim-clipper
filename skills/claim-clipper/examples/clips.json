@@ -1,0 +1,24 @@
+{
+  "transcript": [
+    {
+      "start": "00:00:40",
+      "end": "00:00:48",
+      "text": "Retention fell at the forty second mark because the intro was still the welcome."
+    },
+    {
+      "start": "00:01:10",
+      "end": "00:01:16",
+      "text": "The next point is about titles, not the intro."
+    }
+  ],
+  "clips": [
+    {
+      "start": "00:00:40",
+      "end": "00:00:48",
+      "claim": "Retention fell at the forty second mark because the intro was still the welcome.",
+      "source": "Retention fell at the forty second mark because the intro was still the welcome.",
+      "first_sentence": "Your intro is still saying hello when people leave.",
+      "caption": "The intro was still the welcome."
+    }
+  ]
+}
